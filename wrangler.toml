@@ -1,0 +1,14 @@
+name = "cf-ai-adaptive-learning-assistant"
+main = "src/index.ts"
+compatibility_date = "2024-10-16"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "LEARNING_SESSION"
+class_name = "LearningSessionDO"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["LearningSessionDO"]
